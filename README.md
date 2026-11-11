@@ -6,7 +6,7 @@ Revision guides for the exams of MIT 18.01 Single Variable Calculus (Fall 2007).
 
 | Exam | Topics | File |
 | --- | --- | --- |
-| Exam 1 (Unit 1) | Differentiation rules, chain rule, implicit and logarithmic differentiation, definition of the derivative and limits, tangent lines, graphs of derivatives, differentiability | [MIT_18.01_Unit1_Exam_Review_Guide.pdf](MIT_18.01_Unit1_Exam_Review_Guide.pdf) |
+| Exam 1 (Unit 1) | Differentiation rules, chain rule, implicit and logarithmic differentiation, definition of the derivative and limits, tangent lines, graphs of derivatives, differentiability | MIT 18.01 – Unit 1 Exam Prep Guide.pdf |
 
 Guides for the upcoming exams will be added here.
 
